@@ -12,6 +12,9 @@ III. Approaches/Methods:
 IV. Workflow:
 1.	The screenshot shows the work flow of the program:
 
+![](https://github.com/MadhuriGumma/DeepLearning_projects/blob/master/DL_Lab1/Documentation/Online_output.png)
+
+![](https://github.com/MadhuriGumma/DeepLearning_projects/blob/master/DL_Lab1/Documentation/Online_output.png)
 The events are written to the file in graphs/linear_reg
  
 2.	The below is the output of the logistic regression online 
