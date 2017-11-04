@@ -17,7 +17,7 @@ IV. Workflow:
 ![](https://github.com/MadhuriGumma/DeepLearning_projects/blob/master/DL_Lab1/Documentation/Online_output.png)
 The events are written to the file in graphs/linear_reg
 
-
+![](https://github.com/MadhuriGumma/DeepLearning_projects/blob/master/DL_Lab1/Documentation/Source_output.png)
  
 2.	The below is the output of the logistic regression online 
 
