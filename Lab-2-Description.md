@@ -19,23 +19,18 @@ To run text classification using CNN with new dataset and show the new graphs an
 The events are written to “./runs/1510891489” which is the new timestamp created.
 1.	Scalars output:
  
+![](https://github.com/MadhuriGumma/DeepLearning_projects/blob/master/DL_Lab2/Documentation/DL2_Scalars_Output.png)
 2.	Graphs output:
- 
 
-
+ ![](https://github.com/MadhuriGumma/DeepLearning_projects/blob/master/DL_Lab2/Documentation/Lesson4_graph_Output.png)
 
 3.	Embedding and Loss output:
  
-
-
-
-
-
-
+![](https://github.com/MadhuriGumma/DeepLearning_projects/blob/master/DL_Lab2/Documentation/DL2_output2.png)
 
 4.	Histograms Output
 
- 
+![](https://github.com/MadhuriGumma/DeepLearning_projects/blob/master/DL_Lab2/Documentation/Distributions_output.png)
 
 **V. DataSets:**
 The data sets used are stsa.binary.test.txt and stsa.binary.train.txt files which are used for text classification of word2vec files
