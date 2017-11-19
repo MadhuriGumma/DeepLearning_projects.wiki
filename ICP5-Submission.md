@@ -11,12 +11,14 @@ with tf.Session() as session:
 
 my_writer.add_summary(smm,step)
 and finally, summary is written at each “display_step” for all the “training_iterations”
+![](https://github.com/MadhuriGumma/DeepLearning_projects/blob/master/ICP5/Documentation/graph_ICP5.png)
  
 3.	 Question: Write down the code to save accuracy and loss then plot accuracy and loss in tensor board
 Answer:  loss_summary = tf.summary.scalar("loss", cost)
 acc_summary = tf.summary.scalar("accuracy", accuracy)
 
 The code is explained above
+![](https://github.com/MadhuriGumma/DeepLearning_projects/blob/master/ICP5/Documentation/lossandaccuracy.png)
  
 4.	Question: Change the parameters like Learning rate change the n_input and n_hidden parameters and plot the result to see the change, also see the printed version changed.
 Answer: I have changed the parameters of n_hidden and n_input which speak about the number of layers and the no. of words that it considers in each stride like 3 or 4 which are changed to 1024 and 4 from what is given in inClass.
