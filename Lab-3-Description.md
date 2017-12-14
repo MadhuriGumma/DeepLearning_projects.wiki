@@ -19,15 +19,15 @@ The Objective is to compare the results of text classification using CNN, RNN an
 8.	Validate the same to the test data.
 9.	Evaluate the model with the length of batch_size.
 
-1.	CNN output:
+**1.	CNN output:**
 
  ![](https://github.com/MadhuriGumma/DeepLearning_projects/blob/master/DL_Lab3/Documentation/DL_Lab3_CNN.png)
 
-2.	RNN output:
+**2.	RNN output:**
 
 ![](https://github.com/MadhuriGumma/DeepLearning_projects/blob/master/DL_Lab3/Documentation/DL_Lab3_RNN.png)
 
-3.	LSTM output:
+**3.	LSTM output:**
 
 ![](https://github.com/MadhuriGumma/DeepLearning_projects/blob/master/DL_Lab3/Documentation/DL_Lab3_LSTM.png)
 
